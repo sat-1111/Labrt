@@ -132,4 +132,40 @@
 
   <div class="content">
     <section id="history">
-      <h2>About the Airbus
+      <h2>About the Airbus A380</h2>
+      <p>
+        The Airbus A380 is a double-deck, wide-body, four-engine jet airliner manufactured by Airbus. It is the world's largest passenger airliner, and many airlines have operated it on long-haul flights since its introduction in 2007.
+      </p>
+      <p>
+        Known for its spacious interior and advanced technology, the A380 can carry up to 853 passengers in an all-economy class configuration or around 525 in a typical three-class setup.
+      </p>
+    </section>
+
+    <section id="specifications">
+      <h2>Key Specifications</h2>
+      <ul class="specs-list">
+        <li><strong>Wingspan:</strong> 79.8 meters (261 feet 8 inches)</li>
+        <li><strong>Length:</strong> 72.7 meters (238 feet 7 inches)</li>
+        <li><strong>Height:</strong> 24.1 meters (79 feet)</li>
+        <li><strong>Maximum Takeoff Weight:</strong> 1.2 million pounds (560,000 kg)</li>
+        <li><strong>Range:</strong> 8,000 nautical miles (15,000 km)</li>
+        <li><strong>Cruising Speed:</strong> Mach 0.85 (about 903 km/h or 561 mph)</li>
+      </ul>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Airbus_A380_in_flight_edit2.jpg" alt="Airbus A380 in flight" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/40/A380_Airbus_Farnborough_2010_(2).jpg" alt="A380 on runway" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/67/Airbus_A380-800_Qantas_VH-OQB_01-2014_1.jpg" alt="A380 Qantas livery" />
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    &copy; 2025 Airbus A380 Enthusiasts. All rights reserved.
+  </footer>
+
+</body>
+</html>
